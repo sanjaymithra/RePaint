@@ -160,3 +160,17 @@ ytd-video-preview *,
   border-radius: 0 !important;
 }
 
+/* Fix playlist/Mix cards: remove protruding stack bars that break the top 3D card bevel */
+.collections-stack-wiz__collection-stack1,
+.collections-stack-wiz__collection-stack2,
+.ytCollectionsStackCollectionStack1,
+.ytCollectionsStackCollectionStack2 {
+  display: none !important;
+}
+
+yt-collections-stack,
+yt-collections-stack .collections-stack-wiz__collection-stack-container {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
