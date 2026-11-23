@@ -74,3 +74,20 @@ html:not(#_a):not(#_b):not(#_c) :is(
   color: #000000 !important;
 }
 
+/* Exceptions where text MUST stay white (4-ID specificity beats 3-ID) */
+html:not(#_a):not(#_b):not(#_c):not(#_d) #movie_player :is(div, span, button, a, yt-formatted-string, .ytp-time-display),
+html:not(#_a):not(#_b):not(#_c):not(#_d) .html5-video-player :is(div, span, button, a),
+html:not(#_a):not(#_b):not(#_c):not(#_d) ytd-thumbnail-overlay-time-status-renderer :is(div, span, yt-formatted-string),
+html:not(#_a):not(#_b):not(#_c):not(#_d) badge-shape :is(div, span),
+html:not(#_a):not(#_b):not(#_c):not(#_d) .yt-badge-shape--thumbnail-badge :is(div, span),
+html:not(#_a):not(#_b):not(#_c):not(#_d) ytd-guide-entry-renderer[active] :is(div, span, yt-formatted-string, yt-icon),
+html:not(#_a):not(#_b):not(#_c):not(#_d) ytd-mini-guide-entry-renderer[is-active] :is(div, span, yt-icon),
+html:not(#_a):not(#_b):not(#_c):not(#_d) yt-chip-cloud-chip-renderer[selected] :is(div, span, yt-formatted-string),
+html:not(#_a):not(#_b):not(#_c):not(#_d) yt-chip-cloud-chip-renderer.iron-selected :is(div, span, yt-formatted-string),
+html:not(#_a):not(#_b):not(#_c):not(#_d) yt-chip-cloud-chip-renderer[aria-selected="true"] :is(div, span, yt-formatted-string),
+html:not(#_a):not(#_b):not(#_c):not(#_d) .ytChipShapeActive :is(div, span),
+html:not(#_a):not(#_b):not(#_c):not(#_d) .ytChipShapeActive,
+html:not(#_a):not(#_b):not(#_c):not(#_d) ytd-playlist-panel-video-renderer[selected] :is(div, span, yt-formatted-string, yt-icon) {
+  color: #ffffff !important;
+}
+
