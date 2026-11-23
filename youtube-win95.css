@@ -91,3 +91,72 @@ html:not(#_a):not(#_b):not(#_c):not(#_d) ytd-playlist-panel-video-renderer[selec
   color: #ffffff !important;
 }
 
+/* ==========================================================================
+   3. BASE WIN95 SURFACES & SHARP CORNERS
+   ========================================================================== */
+html,
+body,
+ytd-app,
+#page-manager,
+ytd-browse,
+ytd-watch-flexy,
+ytd-watch-flexy #columns,
+ytd-watch-flexy #primary,
+ytd-watch-flexy #secondary,
+ytd-watch-flexy #below,
+ytd-search,
+ytd-shorts,
+#shorts-container,
+#shorts-inner-container,
+ytd-reel-video-renderer,
+ytd-two-column-browse-results-renderer,
+ytd-rich-grid-renderer,
+ytd-playlist-panel-renderer,
+ytd-playlist-panel-renderer #container,
+ytd-playlist-panel-renderer #items,
+ytd-playlist-panel-video-renderer {
+  background-color: #c0c0c0 !important;
+}
+
+body,
+ytd-app,
+input,
+button,
+yt-formatted-string,
+.yt-core-attributed-string,
+span,
+a,
+h1, h2, h3, h4 {
+  font-family: "Tahoma", "MS Sans Serif", "Segoe UI", Arial, sans-serif !important;
+}
+
+#cinematics.ytd-watch-flexy,
+#cinematics-container,
+#frosted-glass.ytd-app,
+yt-touch-feedback-shape,
+.yt-spec-touch-feedback-shape {
+  display: none !important;
+}
+
+/* Square corners */
+ytd-masthead *,
+ytd-feed-filter-chip-bar-renderer *,
+ytd-mini-guide-renderer *,
+ytd-guide-renderer *,
+ytd-rich-item-renderer *,
+ytd-compact-video-renderer *,
+yt-lockup-view-model *,
+ytd-watch-metadata *,
+ytd-playlist-panel-renderer *,
+.yt-spec-button-shape-next,
+yt-chip-cloud-chip-renderer,
+ytd-thumbnail,
+ytd-thumbnail *,
+yt-thumbnail-view-model,
+yt-thumbnail-view-model *,
+ytd-video-preview *,
+#inline-preview-player,
+#inline-preview-player * {
+  border-radius: 0 !important;
+}
+
