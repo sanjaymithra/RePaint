@@ -46,3 +46,31 @@ html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) {
   color-scheme: light !important;
 }
 
+/* ==========================================================================
+   2. FORCE ALL UI TEXT & ICONS TO BLACK (ZERO-LAG, 3-ID SPECIFICITY)
+   ========================================================================== */
+html:not(#_a):not(#_b):not(#_c) :is(
+  body,
+  yt-formatted-string,
+  .yt-core-attributed-string,
+  .ytChipShapeChip,
+  .yt-spec-button-shape-next,
+  .yt-spec-button-shape-next__button-text-content,
+  .yt-lockup-metadata-view-model__title,
+  .yt-content-metadata-view-model__metadata-text,
+  a,
+  span,
+  div,
+  p,
+  h1,
+  h2,
+  h3,
+  h4,
+  button,
+  input,
+  yt-icon,
+  .yt-icon-shape
+) {
+  color: #000000 !important;
+}
+
