@@ -231,3 +231,23 @@ yt-chip-cloud-chip-renderer #chip-container,
   box-shadow: inset -1px -1px 0 #808080, inset 1px 1px 0 #dfdfdf !important;
 }
 
+/* Raised 3D Win95 Video Cards */
+ytd-rich-item-renderer,
+ytd-compact-video-renderer,
+ytd-video-renderer {
+  background-color: #c0c0c0 !important;
+  padding: 8px !important;
+  box-sizing: border-box !important;
+  border-top: 2px solid #ffffff !important;
+  border-left: 2px solid #ffffff !important;
+  border-right: 2px solid #000000 !important;
+  border-bottom: 2px solid #000000 !important;
+  box-shadow: inset -1px -1px 0 #808080, inset 1px 1px 0 #dfdfdf, 2px 2px 0 rgba(0, 0, 0, 0.18) !important;
+}
+
+/* Thumbnail badges stay black */
+ytd-thumbnail-overlay-time-status-renderer,
+.yt-badge-shape--thumbnail-badge {
+  background-color: #000000 !important;
+}
+
