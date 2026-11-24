@@ -358,7 +358,32 @@ ytd-shorts :is(
   border-left: 2px solid #000000 !important;
   border-right: 2px solid #ffffff !important;
   border-bottom: 2px solid #ffffff !important;
-  box-shadow: inset 1px 1px 0 #808080 !important;
+  box-shadow: inset 1px 1px 0 #606060 !important;
   transform: translate(1px, 1px);
 }
 
+/* Shorts Action Bar Labels (21k, 0, Save, Share, Remix) */
+reel-action-bar-view-model :is(span, div, yt-formatted-string, .yt-core-attributed-string),
+ytd-reel-player-overlay-renderer #actions :is(span, yt-formatted-string) {
+  color: #000000 !important;
+  font-weight: 700 !important;
+}
+
+/* Keep text overlaid directly on the Shorts video readable (white + shadow), except buttons */
+html:not(#_a):not(#_b):not(#_c):not(#_d) :is(
+  ytd-reel-player-overlay-renderer #metadata-container,
+  yt-reel-metapanel-view-model,
+  ytd-reel-player-header-renderer
+) :is(a, span, yt-formatted-string, .yt-core-attributed-string) {
+  color: #ffffff !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9) !important;
+}
+
+html:not(#_a):not(#_b):not(#_c):not(#_d) :is(
+  ytd-reel-player-overlay-renderer #metadata-container,
+  yt-reel-metapanel-view-model,
+  ytd-reel-player-header-renderer
+) button :is(span, yt-formatted-string, .yt-core-attributed-string) {
+  color: #000000 !important;
+  text-shadow: none !important;
+}
