@@ -174,3 +174,60 @@ yt-collections-stack .collections-stack-wiz__collection-stack-container {
   padding-top: 0 !important;
 }
 
+/* ==========================================================================
+   4. HEADER, SIDEBAR, CHIPS & POPPED CARDS/BUTTONS
+   ========================================================================== */
+ytd-masthead,
+#masthead-container.ytd-app,
+#background.ytd-masthead {
+  background-color: #c0c0c0 !important;
+  background-image: none !important;
+  border-bottom: 2px solid #808080 !important;
+  box-shadow: inset 0 -1px 0 #000000, 0 1px 0 #ffffff !important;
+}
+
+ytd-searchbox #container.ytd-searchbox,
+.ytSearchboxComponentInputBox {
+  background-color: #ffffff !important;
+  border-top: 2px solid #808080 !important;
+  border-left: 2px solid #808080 !important;
+  border-right: 2px solid #ffffff !important;
+  border-bottom: 2px solid #ffffff !important;
+  box-shadow: inset 1px 1px 0 #000000 !important;
+}
+
+ytd-mini-guide-renderer,
+ytd-guide-renderer,
+#guide-content.ytd-app,
+#guide-inner-content.ytd-app {
+  background-color: #c0c0c0 !important;
+  border-right: 2px solid #808080 !important;
+  box-shadow: inset -1px 0 0 #ffffff !important;
+}
+
+ytd-guide-entry-renderer[active] tp-yt-paper-item,
+ytd-mini-guide-entry-renderer[is-active],
+yt-chip-cloud-chip-renderer[selected] #chip-container,
+yt-chip-cloud-chip-renderer.iron-selected #chip-container,
+.ytChipShapeActive,
+ytd-playlist-panel-video-renderer[selected] {
+  background-color: #000080 !important;
+}
+
+/* Raised 3D Win95 Buttons */
+button.yt-spec-button-shape-next,
+a.yt-spec-button-shape-next,
+ytd-masthead #guide-button,
+.ytSearchboxComponentSearchButton,
+#voice-search-button button,
+ytd-notification-topbar-button-renderer button,
+yt-chip-cloud-chip-renderer #chip-container,
+.ytChipShapeChip {
+  background-color: #c0c0c0 !important;
+  border-top: 2px solid #ffffff !important;
+  border-left: 2px solid #ffffff !important;
+  border-right: 2px solid #000000 !important;
+  border-bottom: 2px solid #000000 !important;
+  box-shadow: inset -1px -1px 0 #808080, inset 1px 1px 0 #dfdfdf !important;
+}
+
