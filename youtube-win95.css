@@ -304,3 +304,61 @@ html:not(#_a):not(#_b):not(#_c) ytd-shorts :is(
   background-image: none !important;
 }
 
+/* Win95 3D Window Frame around the 9:16 Shorts video player */
+html:not(#_a):not(#_b):not(#_c) ytd-reel-video-renderer #shorts-player,
+html:not(#_a):not(#_b):not(#_c) ytd-reel-video-renderer ytd-player#shorts-player,
+html:not(#_a):not(#_b):not(#_c) ytd-reel-video-renderer .html5-video-player {
+  background-color: transparent !important;
+  border-radius: 0 !important;
+  border-top: 2px solid #ffffff !important;
+  border-left: 2px solid #ffffff !important;
+  border-right: 2px solid #000000 !important;
+  border-bottom: 2px solid #000000 !important;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.25) !important;
+}
+
+/* Shorts Right-Side Action Buttons, Subscribe & Nav Arrows */
+html:not(#_a):not(#_b):not(#_c) ytd-shorts :is(
+  button.yt-spec-button-shape-next,
+  a.yt-spec-button-shape-next,
+  .yt-spec-button-shape-next--icon-button,
+  reel-action-bar-view-model button,
+  yt-subscribe-button-view-model button,
+  #navigation-button-up button,
+  #navigation-button-down button
+) {
+  border-radius: 0 !important;
+  background-color: #c0c0c0 !important;
+  color: #000000 !important;
+  border-top: 2px solid #ffffff !important;
+  border-left: 2px solid #ffffff !important;
+  border-right: 2px solid #000000 !important;
+  border-bottom: 2px solid #000000 !important;
+  box-shadow: inset -1px -1px 0 #808080, inset 1px 1px 0 #dfdfdf, 2px 2px 0 rgba(0, 0, 0, 0.2) !important;
+}
+
+ytd-shorts :is(
+  button.yt-spec-button-shape-next,
+  a.yt-spec-button-shape-next,
+  reel-action-bar-view-model button,
+  yt-subscribe-button-view-model button,
+  #navigation-button-up button,
+  #navigation-button-down button
+):hover {
+  background-color: #d4d0c8 !important;
+}
+
+ytd-shorts :is(
+  button.yt-spec-button-shape-next,
+  a.yt-spec-button-shape-next,
+  reel-action-bar-view-model button,
+  yt-subscribe-button-view-model button
+):active {
+  border-top: 2px solid #000000 !important;
+  border-left: 2px solid #000000 !important;
+  border-right: 2px solid #ffffff !important;
+  border-bottom: 2px solid #ffffff !important;
+  box-shadow: inset 1px 1px 0 #808080 !important;
+  transform: translate(1px, 1px);
+}
+
