@@ -251,3 +251,56 @@ ytd-thumbnail-overlay-time-status-renderer,
   background-color: #000000 !important;
 }
 
+/* ==========================================================================
+   5. SHORTS PAGE — 90s WIN95 LAYOUT & RAISED SQUARE BUTTONS
+   ========================================================================== */
+ytd-shorts-cinematics-renderer,
+#shorts-cinematics,
+ytd-shorts canvas,
+ytd-shorts [id*="cinematic"],
+ytd-shorts [class*="cinematic"],
+ytd-shorts [id*="ambient"],
+ytd-shorts [class*="ambient"] {
+  display: none !important;
+}
+
+/* Outer Shorts containers: Win95 #c0c0c0 (guaranteed behind <video> via :has(video)) */
+html:not(#_a):not(#_b):not(#_c) ytd-shorts,
+html:not(#_a):not(#_b):not(#_c) ytd-shorts :is(
+  #shorts-container,
+  #shorts-inner-container,
+  ytd-reel-video-renderer,
+  .reel-video-in-sequence,
+  .reel-video-in-sequence-new,
+  #player-container,
+  reel-action-bar-view-model,
+  #actions,
+  #action-bar
+),
+html:not(#_a):not(#_b):not(#_c) #shorts-inner-container > div:has(video),
+html:not(#_a):not(#_b):not(#_c) ytd-reel-video-renderer > div:has(video) {
+  background-color: #c0c0c0 !important;
+  background-image: none !important;
+  border-radius: 0 !important;
+}
+
+/* Clear any dark scrim/cinematic/gradient layers without hiding <video> */
+html:not(#_a):not(#_b):not(#_c) ytd-shorts :is(
+  [id*="cinematic"],
+  [class*="cinematic"],
+  [id*="scrim"],
+  [class*="scrim"],
+  [class*="gradient"],
+  [id*="ambient"],
+  [class*="ambient"],
+  .player-wrapper,
+  ytd-reel-player-overlay-renderer,
+  #overlay,
+  .overlay,
+  .reel-player-overlay-main-content,
+  .player-controls
+) {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
