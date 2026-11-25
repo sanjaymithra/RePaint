@@ -53,3 +53,50 @@ body.crt-screen {
   gap: 12px;
 }
 
+/* Header */
+.cyber-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.brand-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.synth-logo {
+  position: relative;
+  width: 26px;
+  height: 26px;
+  background: linear-gradient(135deg, #1e2430 0%, #141820 100%);
+  border: 1px solid var(--border-hover);
+  border-radius: 4px;
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.synth-logo svg {
+  display: block;
+}
+
+.brand-title {
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+  line-height: 1.15;
+}
+
+.brand-tag {
+  font-size: 10.5px;
+  font-weight: 500;
+  color: var(--text-muted);
+  display: block;
+}
+
