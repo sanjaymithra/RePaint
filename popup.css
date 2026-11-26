@@ -74,7 +74,7 @@ body.crt-screen {
   height: 26px;
   background: linear-gradient(135deg, #1e2430 0%, #141820 100%);
   border: 1px solid var(--border-hover);
-  border-radius: 4px;
+  border-radius: 8px;
   color: var(--accent);
   display: flex;
   align-items: center;
@@ -117,7 +117,7 @@ body.crt-screen {
   height: 20px;
   background: #262b35;
   border: 1px solid var(--border-hover);
-  border-radius: 4px;
+  border-radius: 8px;
   position: relative;
   transition: background-color 0.18s ease, border-color 0.18s ease;
 }
@@ -171,7 +171,7 @@ body.crt-screen {
 }
 
 .profiles-list::-webkit-scrollbar-thumb {
-  background: var(--border-subtle);
+  background: var(--border-hover);
   border-radius: 999px;
 }
 
@@ -182,7 +182,7 @@ body.crt-screen {
   padding: 9px 11px;
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
-  border-radius: 4px;
+  border-radius: 8px;
   transition: background-color 0.15s ease, border-color 0.15s ease;
 }
 
@@ -293,7 +293,7 @@ body.crt-screen {
   padding: 8px 12px;
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
-  border-radius: 4px;
+  border-radius: 8px;
   color: var(--text-primary);
   font-family: var(--font-sans);
   font-size: 12.5px;
@@ -318,7 +318,7 @@ body.crt-screen {
 .modal-view {
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
-  border-radius: 4px;
+  border-radius: 8px;
   overflow: hidden;
 }
 
@@ -344,7 +344,7 @@ body.crt-screen {
   font-size: 12px;
   cursor: pointer;
   padding: 2px 5px;
-  border-radius: 4px;
+  border-radius: 8px;
   transition: color 0.15s ease, background-color 0.15s ease;
 }
 
@@ -472,3 +472,29 @@ body.crt-screen {
   border-color: var(--accent-hover);
 }
 
+/* Minimal Footer */
+.app-credit-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.credit-author {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.credit-link {
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.credit-link:hover {
+  color: var(--text-primary);
+}
