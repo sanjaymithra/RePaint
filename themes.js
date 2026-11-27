@@ -1,7 +1,34 @@
 // Shared between content.js, background.js, popup.js, and options.js (plain script, no modules — kept
 // compatible with MV3 service worker + content script + webpage contexts).
 
-const REPAINT_DEFAULT_PROFILES = {};
+const REPAINT_DEFAULT_PROFILES = {
+  "youtube.com": {
+    name: "YouTube Crimson",
+    css: `/* YouTube Crimson — Bold Red Theme */
+:root, html, html[dark], body, ytd-app {
+  --yt-spec-base-background: #120406 !important;
+  --yt-spec-raised-background: #1c070a !important;
+  --yt-spec-menu-background: #1c070a !important;
+  --yt-spec-call-to-action: #ef4444 !important;
+  --yt-spec-brand-icon-active: #ef4444 !important;
+}
+
+html, body, ytd-app, #page-manager, ytd-browse, ytd-watch-flexy, #primary, #secondary {
+  background-color: #120406 !important;
+}
+
+ytd-masthead, #background.ytd-masthead {
+  background-color: #1f060a !important;
+  border-bottom: 2px solid #ef4444 !important;
+  box-shadow: 0 2px 14px rgba(239, 68, 68, 0.25) !important;
+}
+
+`,
+    sourceUrl: "",
+    enabled: true,
+    updatedAt: Date.now()
+  },
+};
 
 function repaintNormalizeHostname(raw) {
   if (!raw) return "local-file";
