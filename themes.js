@@ -36,11 +36,29 @@ yt-chip-cloud-chip-renderer[selected] #chip-container,
   color: #ffffff !important;
 }
 
-`,
+ytd-rich-item-renderer {
+  background-color: #1b0609 !important;
+  border: 1px solid rgba(239, 68, 68, 0.35) !important;
+  border-radius: 10px !important;
+  padding: 6px !important;
+  box-sizing: border-box !important;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease !important;
+}
+
+ytd-rich-item-renderer:hover {
+  border-color: #ef4444 !important;
+  box-shadow: 0 0 12px rgba(239, 68, 68, 0.22) !important;
+}
+
+#progress.yt-page-navigation-progress,
+.ytp-play-progress {
+  background-color: #ef4444 !important;
+}`,
     sourceUrl: "",
     enabled: true,
     updatedAt: Date.now()
   },
+
 };
 
 function repaintNormalizeHostname(raw) {
