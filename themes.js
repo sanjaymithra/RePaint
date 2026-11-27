@@ -23,6 +23,19 @@ ytd-masthead, #background.ytd-masthead {
   box-shadow: 0 2px 14px rgba(239, 68, 68, 0.25) !important;
 }
 
+ytd-mini-guide-renderer, ytd-guide-renderer, #guide-inner-content.ytd-app {
+  background-color: #170508 !important;
+  border-right: 1px solid rgba(239, 68, 68, 0.3) !important;
+}
+
+ytd-guide-entry-renderer[active] tp-yt-paper-item,
+ytd-mini-guide-entry-renderer[is-active],
+yt-chip-cloud-chip-renderer[selected] #chip-container,
+.ytChipShapeActive {
+  background-color: #dc2626 !important;
+  color: #ffffff !important;
+}
+
 `,
     sourceUrl: "",
     enabled: true,
