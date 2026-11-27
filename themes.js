@@ -58,7 +58,40 @@ ytd-rich-item-renderer:hover {
     enabled: true,
     updatedAt: Date.now()
   },
+  "instagram.com": {
+    name: "Instagram Gold",
+    css: `/* Instagram Gold — Bold Yellow Theme (Feed, DMs, Profile & Reels) */
+:root, html, body {
+  --ig-primary-background: 20, 16, 4 !important;
+  --ig-secondary-background: 30, 24, 6 !important;
+  --ig-elevated-background: 36, 29, 8 !important;
+  --ig-highlight-background: 48, 38, 10 !important;
+  --ig-primary-button: 234, 179, 8 !important;
+  --ig-primary-button-hover: 250, 204, 21 !important;
+  --ig-stroke: 161, 128, 16 !important;
+  --ig-separator: 120, 95, 10 !important;
+  --ig-link: 250, 204, 21 !important;
+  --ig-badge: 250, 204, 21 !important;
+  background-color: #141004 !important;
+}
 
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #ca8a04, #facc15, #fde047, #ca8a04);
+  z-index: 99999;
+  pointer-events: none;
+}
+
+`,
+    sourceUrl: "",
+    enabled: true,
+    updatedAt: Date.now()
+  },
 };
 
 function repaintNormalizeHostname(raw) {
