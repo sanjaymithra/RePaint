@@ -87,6 +87,28 @@ body::before {
   pointer-events: none;
 }
 
+/* Left Sidebar & Navigation */
+div:has(> div > div > a[href="/direct/inbox/"]),
+nav[role="navigation"] {
+  border-right: 1px solid rgba(250, 204, 21, 0.3) !important;
+}
+
+/* Search inputs (DMs & Explore) */
+input[placeholder="Search"],
+input[aria-label="Search input"] {
+  background-color: #201a06 !important;
+  border: 1px solid rgba(250, 204, 21, 0.45) !important;
+  color: #fef08a !important;
+}
+
+/* Primary Buttons (Send message, Follow, etc. — without touching DM rows/notes) */
+div[role="button"][style*="background-color: rgb(0, 149, 246)"],
+button[style*="background-color: rgb(0, 149, 246)"] {
+  background-color: #eab308 !important;
+  color: #090702 !important;
+  font-weight: 700 !important;
+}
+
 `,
     sourceUrl: "",
     enabled: true,
