@@ -109,11 +109,32 @@ button[style*="background-color: rgb(0, 149, 246)"] {
   font-weight: 700 !important;
 }
 
-`,
+/* Feed Post Cards */
+article {
+  background-color: #1c1605 !important;
+  border: 1.5px solid rgba(250, 204, 21, 0.45) !important;
+  border-radius: 12px !important;
+  padding: 12px !important;
+  box-sizing: border-box !important;
+  box-shadow: 0 0 18px rgba(250, 204, 21, 0.14) !important;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease !important;
+}
+
+article:hover {
+  border-color: #facc15 !important;
+  box-shadow: 0 0 18px rgba(250, 204, 21, 0.2) !important;
+}
+
+a[role="link"]:hover,
+a[role="link"]:hover svg,
+div[role="button"]:hover svg {
+  color: #facc15 !important;
+}`,
     sourceUrl: "",
     enabled: true,
     updatedAt: Date.now()
   },
+
 };
 
 function repaintNormalizeHostname(raw) {
