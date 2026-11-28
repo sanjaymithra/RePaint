@@ -134,7 +134,32 @@ div[role="button"]:hover svg {
     enabled: true,
     updatedAt: Date.now()
   },
+  "github.com": {
+    name: "GitHub Hacker Green",
+    css: `/* GitHub Hacker Green — Terminal Matrix Theme */
+:root, [data-color-mode="dark"], [data-color-mode="light"] {
+  --bgColor-default: #020804 !important;
+  --bgColor-muted: #051309 !important;
+  --borderColor-default: rgba(0, 255, 102, 0.3) !important;
+  --color-canvas-default: #020804 !important;
+  --color-canvas-subtle: #051309 !important;
+  --color-fg-default: #c8ffd8 !important;
+  --color-accent-fg: #00ff66 !important;
+  --fgColor-accent: #00ff66 !important;
+  color-scheme: dark !important;
+}
 
+html, body {
+  background-color: #020804 !important;
+  color: #c8ffd8 !important;
+  font-family: "SF Mono", "JetBrains Mono", "Consolas", monospace !important;
+}
+
+`,
+    sourceUrl: "",
+    enabled: true,
+    updatedAt: Date.now()
+  }
 };
 
 function repaintNormalizeHostname(raw) {
