@@ -155,6 +155,21 @@ html, body {
   font-family: "SF Mono", "JetBrains Mono", "Consolas", monospace !important;
 }
 
+.AppHeader, .Header {
+  background-color: #04140a !important;
+  border-bottom: 1.5px solid #00ff66 !important;
+  box-shadow: 0 0 14px rgba(0, 255, 102, 0.2) !important;
+}
+
+.Box, .BorderGrid-cell, .prc-PageLayout-Pane {
+  background-color: #041008 !important;
+  border-color: rgba(0, 255, 102, 0.28) !important;
+}
+
+a, .Link--primary {
+  color: #00ff66 !important;
+}
+
 `,
     sourceUrl: "",
     enabled: true,
