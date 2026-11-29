@@ -71,7 +71,7 @@ async function updateBadge(tabId, url) {
 
     const isEnabled = !!(match && match.profile && match.profile.enabled);
     chrome.action.setBadgeText({ tabId, text: isEnabled ? "ON" : "" });
-    chrome.action.setBadgeBackgroundColor({ tabId, color: "#ff007f" });
+    chrome.action.setBadgeBackgroundColor({ tabId, color: "#2563eb" });
   });
 }
 
