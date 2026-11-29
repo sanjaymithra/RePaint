@@ -47,7 +47,7 @@ ytd-rich-item-renderer {
 
 ytd-rich-item-renderer:hover {
   border-color: #ef4444 !important;
-  box-shadow: 0 0 12px rgba(239, 68, 68, 0.22) !important;
+  box-shadow: 0 0 16px rgba(239, 68, 68, 0.3) !important;
 }
 
 #progress.yt-page-navigation-progress,
