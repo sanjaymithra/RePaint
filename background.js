@@ -32,6 +32,14 @@ chrome.runtime.onInstalled.addListener(() => {
     }
     if (!store.siteProfiles) {
       toSet.siteProfiles = REPAINT_DEFAULT_PROFILES;
+    } else {
+      const cleaned = { ...store.siteProfiles };
+      let changed = false;
+      if (cleaned["news.ycombinator.com"] && cleaned["news.ycombinator.com"].name === "Hacker News Synthwave") {
+        delete cleaned["news.ycombinator.com"];
+        changed = true;
+      }
+      if (changed) toSet.siteProfiles = cleaned;
     }
     if (Object.keys(toSet).length > 0) {
       chrome.storage.local.set(toSet, () => {
