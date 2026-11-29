@@ -39,6 +39,10 @@ chrome.runtime.onInstalled.addListener(() => {
         delete cleaned["news.ycombinator.com"];
         changed = true;
       }
+      if (cleaned["github.com"] && (cleaned["github.com"].name === "GitHub Cyber Neon" || cleaned["github.com"].name === "GitHub Midnight Emerald")) {
+        cleaned["github.com"] = REPAINT_DEFAULT_PROFILES["github.com"];
+        changed = true;
+      }
       if (changed) toSet.siteProfiles = cleaned;
     }
     if (Object.keys(toSet).length > 0) {
