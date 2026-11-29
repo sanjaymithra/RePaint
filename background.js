@@ -43,6 +43,14 @@ chrome.runtime.onInstalled.addListener(() => {
         cleaned["github.com"] = REPAINT_DEFAULT_PROFILES["github.com"];
         changed = true;
       }
+      if (cleaned["youtube.com"] && (cleaned["youtube.com"].name === "YouTube Midnight Slate" || cleaned["youtube.com"].name === "YouTube Crimson")) {
+        cleaned["youtube.com"] = REPAINT_DEFAULT_PROFILES["youtube.com"];
+        changed = true;
+      }
+      if (cleaned["instagram.com"] && (cleaned["instagram.com"].name === "Instagram Obsidian" || cleaned["instagram.com"].name === "Instagram Rainbow" || cleaned["instagram.com"].name === "Instagram Gold")) {
+        cleaned["instagram.com"] = REPAINT_DEFAULT_PROFILES["instagram.com"];
+        changed = true;
+      }
       if (changed) toSet.siteProfiles = cleaned;
     }
     if (Object.keys(toSet).length > 0) {
