@@ -122,7 +122,7 @@ article {
 
 article:hover {
   border-color: #facc15 !important;
-  box-shadow: 0 0 18px rgba(250, 204, 21, 0.2) !important;
+  box-shadow: 0 0 24px rgba(250, 204, 21, 0.3) !important;
 }
 
 a[role="link"]:hover,
