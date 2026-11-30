@@ -171,7 +171,7 @@ body.crt-screen {
 }
 
 .profiles-list::-webkit-scrollbar-thumb {
-  background: var(--border-hover);
+  background: var(--border-subtle);
   border-radius: 999px;
 }
 
