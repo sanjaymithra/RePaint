@@ -174,7 +174,7 @@ a, .Link--primary {
   background-color: #00ff66 !important;
   border-color: #00ff66 !important;
   color: #020804 !important;
-  font-weight: 600 !important;
+  font-weight: 700 !important;
   box-shadow: 0 0 12px rgba(0, 255, 102, 0.45) !important;
 }`,
     sourceUrl: "",
