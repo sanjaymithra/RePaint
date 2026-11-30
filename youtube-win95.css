@@ -379,3 +379,11 @@ html:not(#_a):not(#_b):not(#_c):not(#_d) :is(
   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9) !important;
 }
 
+html:not(#_a):not(#_b):not(#_c):not(#_d) :is(
+  ytd-reel-player-overlay-renderer #metadata-container,
+  yt-reel-metapanel-view-model,
+  ytd-reel-player-header-renderer
+) button :is(span, yt-formatted-string, .yt-core-attributed-string) {
+  color: #000000 !important;
+  text-shadow: none !important;
+}
